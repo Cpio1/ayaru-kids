@@ -106,7 +106,10 @@ const kz = {
   documents: {
     eyebrow: "Ресми ақпарат",
     title: "Құжаттар",
-    empty: "Құжаттар жақын арада жарияланады.",
+    folderTitle: "Балабақша құжаттары",
+    folderText: "Балабақшаның ресми құжаттары Mail.ru бұлтында сақталған.",
+    folderCta: "Құжаттарды қарау",
+    folderSource: "Mail.ru бұлты",
     view: "Қарау",
     download: "Жүктеу",
     opensNew: "(жаңа бетте ашылады)",
@@ -238,7 +241,10 @@ const ru: Dictionary = {
   documents: {
     eyebrow: "Официальная информация",
     title: "Документы",
-    empty: "Документы будут опубликованы в ближайшее время.",
+    folderTitle: "Документы детского сада",
+    folderText: "Официальные документы детского сада хранятся в облаке Mail.ru.",
+    folderCta: "Смотреть документы",
+    folderSource: "Облако Mail.ru",
     view: "Открыть",
     download: "Скачать",
     opensNew: "(откроется в новой вкладке)",

@@ -39,7 +39,7 @@ export default function Home() {
           <Nutrition />
           <Activities />
           <Gallery photos={gallery} />
-          <Documents docs={docs} />
+          <Documents docs={docs} folderUrl={kindergarten.documentsFolderUrl} />
           <Contacts />
         </main>
         <Footer />

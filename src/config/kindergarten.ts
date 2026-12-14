@@ -136,7 +136,10 @@ export const kindergarten = {
     galleryDir: "/images/gallery",
   },
 
-  /** Add confirmed documents here. Empty list → "documents coming soon" message. */
+  /** Public Mail.ru Cloud folder with the kindergarten's documents ("Құжаттарды қарау" button). */
+  documentsFolderUrl: "https://cloud.mail.ru/public/1iCq/UKbo2kHAG",
+
+  /** Add confirmed individual documents here (shown as separate cards under the folder card). */
   documents: [] as DocumentItem[],
 
   /** Add the real weekly menu here when it is provided. Empty → menu block is hidden. */
