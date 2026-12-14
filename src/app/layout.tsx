@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
 import { Caveat, Nunito } from "next/font/google";
 import { Providers } from "./providers";
 import { ClipDefs } from "@/components/decor/ClipDefs";
@@ -53,7 +54,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="kk" className={`${nunito.variable} ${caveat.variable}`} style={{ colorScheme: "light" }}>
       <body className="min-h-dvh antialiased">

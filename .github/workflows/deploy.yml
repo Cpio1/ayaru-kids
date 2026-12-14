@@ -42,8 +42,8 @@ jobs:
 
       - name: Build (static export)
         env:
-          # "" for a custom domain or <user>.github.io repo, "/<repo>" for a project site.
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # Project site → https://cpio1.github.io/ayaru-kids/ (falls back to /ayaru-kids).
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path || '/ayaru-kids' }}
           NEXT_TELEMETRY_DISABLED: 1
         run: npm run build
 
